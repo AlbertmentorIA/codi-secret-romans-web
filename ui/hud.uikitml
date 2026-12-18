@@ -1,0 +1,36 @@
+<!-- Progrés i estat del repte. -->
+<style>
+  .root { flex-direction: column; width: 400px; }
+  .content { flex-direction: column; gap: 7px; padding: 22px; }
+  .big { color: #b45309; font-size: 40px; font-weight: 700; }
+  .big:dark { color: #ffd54a; }
+
+  .eyebrow { color: #8d5a12; font-size: 16px; font-weight: 700; letter-spacing: 1.4px; }
+  .eyebrow:dark { color: #ffcc66; }
+  .heading { color: #1c1d20; font-size: 30px; font-weight: 700; line-height: 36px; }
+  .heading:dark { color: #fafaf7; }
+  .body { color: #3a3b40; font-size: 21px; line-height: 28px; }
+  .body:dark { color: #dddfe3; }
+  .small { color: #3a3b40; font-size: 18px; line-height: 24px; }
+  .small:dark { color: #c9ccd3; }
+  .box { flex-direction: column; gap: 4px; padding-top: 10px; padding-bottom: 10px; padding-left: 14px; padding-right: 14px; border-radius: 14px; background-color: #e8e4da; }
+  .box:dark { background-color: #2d261c; }
+  .row { flex-direction: row; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+</style>
+<Panel id="root" class="root">
+  <div class="content">
+    <span class="eyebrow">PROGRÉS</span>
+    <span id="hud-points" class="big">0 punts</span>
+    <span id="hud-badges" class="small">Insígnies: 0 / 8</span>
+    <span id="hud-levels" class="small">Nivells: 0 / 5</span>
+    <span id="hud-pending" class="small">-</span>
+    <div class="box">
+      <span class="eyebrow">REPTE ACTUAL</span>
+      <span id="hud-goal" class="small">-</span>
+      <span id="hud-secrets" class="small">-</span>
+      <span id="hud-info" class="small">-</span>
+    </div>
+    <span class="small">Agafa tauletes i fitxes amb el raig (gallet) o amb la pinça. Prem les fletxes del pany i el botó OBRE. Toca àmfores, estàtues i pedres: hi pot haver secrets!</span>
+  </div>
+</Panel>
